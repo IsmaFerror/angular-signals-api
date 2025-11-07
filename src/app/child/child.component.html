@@ -1,0 +1,17 @@
+<h2>Soy el Componente Hijo (Datos de API)</h2>
+
+@if (posts().length > 0) {
+  
+  <p>Mostrando {{ posts().length }} posts:</p>
+  
+  <ul>
+    @for (post of posts(); track post.id) {
+      <li>
+        <strong>{{ post.title }}</strong>
+      </li>
+    }
+  </ul>
+
+} @else {
+  <p>Cargando datos de la API...</p>
+}
